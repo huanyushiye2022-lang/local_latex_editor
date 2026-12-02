@@ -1,0 +1,67 @@
+# ---- 依赖与构建产物 ----
+node_modules/
+src/dist/
+src/vendor/
+build/
+dist/
+release/
+.npm-cache/
+.electron-cache/
+
+# ---- 运行时数据（便携模式 / 测试） ----
+.userdata/
+.userdata-dev/
+.userdata-test*/
+.userdata-final/
+.userdata-idle/
+runtime/
+
+# ---- 本机调试 / 测试产物 ----
+.snapshots/
+.demo/
+.demo2/
+.demo3/
+.test/
+tmp_probe/
+app-run.log
+app-run*.log
+boot*.log
+run-*.txt
+launch-out.txt
+ver.txt
+chrome-debug.log
+*.lnk
+
+# ---- 本机 npm 配置（含本机缓存路径，由 bootstrap 生成） ----
+.npmrc
+
+# ---- LaTeX 编译产物 ----
+.localtex/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+*.nav
+*.snm
+*.vrb
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.env
+.env.local
